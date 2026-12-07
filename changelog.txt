@@ -1,0 +1,5 @@
+## v1.0.0 (2026-12-07)
+- Initial release
+- Added streaming section to home screen
+- Support for streaming addon detection and display
+- Based on Kodi's default Estuary skin

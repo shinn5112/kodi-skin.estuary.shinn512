@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="skin.estuary.shinn512" name="Shinn5112's Estuary" version="1.0.0" provider-name="shinn5112">
+    <requires>
+        <import addon="xbmc.gui" version="5.14.0"/>
+    </requires>
+    <extension point="xbmc.gui.skin" debugging="false">
+        <res width="1920" height="1080" aspect="16:9" default="true" folder="1080i"/>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Shinn5112's Estuary - Custom Estuary skin with streaming section</summary>
+        <description lang="en_GB">An enhanced version of the Estuary skin that adds a dedicated "Streaming" section to the home screen for quick access to your favorite streaming addons like Hulu, Crunchyroll, and more.</description>
+        <disclaimer lang="en_GB">This skin is based on the Estuary skin</disclaimer>
+        <platform>all</platform>
+        <license>Creative Commons Attribution Non Commercial Share Alike 4.0</license>
+        <forum>https://github.com/shinn5112</forum>
+        <website>https://github.com/shinn5112</website>
+        <source>https://github.com/shinn5112/kodi</source>
+        <assets>
+            <icon>media/logos/logo.png</icon>
+            <fanart>media/videos/bg.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

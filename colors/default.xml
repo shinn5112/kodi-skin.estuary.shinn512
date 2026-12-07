@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<colors>
+    <!-- Primary Colors -->
+    <color name="white">ffffffff</color>
+    <color name="black">ff000000</color>
+    <color name="gray">ff808080</color>
+    <color name="darkgray">ff404040</color>
+    
+    <!-- Accent Colors -->
+    <color name="highlight">ff00a4ff</color>
+    <color name="focus">ff00a4ff</color>
+    <color name="selected">ff00a4ff</color>
+    
+    <!-- Text Colors -->
+    <color name="textcolor">ffffffff</color>
+    <color name="textcolordark">ff000000</color>
+    <color name="textcolorgray">ff808080</color>
+    
+    <!-- Background Colors -->
+    <color name="background">ff1a1a1a</color>
+    <color name="backgroundfocus">ff2d2d2d</color>
+</colors>

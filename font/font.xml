@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<fonts>
+    <!-- Default font - Open Sans -->
+    <font>
+        <name>font12</name>
+        <size>24</size>
+        <style>normal</style>
+        <color>textcolor</color>
+    </font>
+    <font>
+        <name>font12_bold</name>
+        <size>24</size>
+        <style>bold</style>
+        <color>textcolor</color>
+    </font>
+    <font>
+        <name>font14</name>
+        <size>28</size>
+        <style>normal</style>
+        <color>textcolor</color>
+    </font>
+    <font>
+        <name>font14_title</name>
+        <size>32</size>
+        <style>normal</style>
+        <color>textcolor</color>
+    </font>
+    <font>
+        <name>font14_title_bold</name>
+        <size>32</size>
+        <style>bold</style>
+        <color>textcolor</color>
+    </font>
+    <font>
+        <name>font16_title</name>
+        <size>48</size>
+        <style>normal</style>
+        <color>textcolor</color>
+    </font>
+</fonts>
