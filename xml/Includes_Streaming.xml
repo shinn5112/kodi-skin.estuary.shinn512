@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <includes>
 	<!--
-		Tile widget (same look as WidgetListCategories) with a fixed list of known
-		streaming add-ons. An entry only shows when its add-on is enabled.
-		To support another service, copy an <item> and change the add-on id (all 5 places).
+		Tile widget (same look as WidgetListCategories) listing the streaming add-ons
+		chosen through the Streaming Hub companion add-on.
 	-->
 	<include name="WidgetListStreaming">
 		<param name="icon">$INFO[ListItem.Icon]</param>
@@ -101,43 +100,7 @@
 						</control>
 					</control>
 				</focusedlayout>
-				<content>
-					<item>
-						<label>$INFO[System.AddonTitle(plugin.video.crunchyroll)]</label>
-						<onclick>ActivateWindow(videos,plugin://plugin.video.crunchyroll/,return)</onclick>
-						<icon>$INFO[System.AddonIcon(plugin.video.crunchyroll)]</icon>
-						<thumb>$INFO[System.AddonIcon(plugin.video.crunchyroll)]</thumb>
-						<visible>System.AddonIsEnabled(plugin.video.crunchyroll)</visible>
-					</item>
-					<item>
-						<label>$INFO[System.AddonTitle(plugin.video.hidive)]</label>
-						<onclick>ActivateWindow(videos,plugin://plugin.video.hidive/,return)</onclick>
-						<icon>$INFO[System.AddonIcon(plugin.video.hidive)]</icon>
-						<thumb>$INFO[System.AddonIcon(plugin.video.hidive)]</thumb>
-						<visible>System.AddonIsEnabled(plugin.video.hidive)</visible>
-					</item>
-					<item>
-						<label>$INFO[System.AddonTitle(plugin.video.netflix)]</label>
-						<onclick>ActivateWindow(videos,plugin://plugin.video.netflix/,return)</onclick>
-						<icon>$INFO[System.AddonIcon(plugin.video.netflix)]</icon>
-						<thumb>$INFO[System.AddonIcon(plugin.video.netflix)]</thumb>
-						<visible>System.AddonIsEnabled(plugin.video.netflix)</visible>
-					</item>
-					<item>
-						<label>$INFO[System.AddonTitle(plugin.video.amazon-test)]</label>
-						<onclick>ActivateWindow(videos,plugin://plugin.video.amazon-test/,return)</onclick>
-						<icon>$INFO[System.AddonIcon(plugin.video.amazon-test)]</icon>
-						<thumb>$INFO[System.AddonIcon(plugin.video.amazon-test)]</thumb>
-						<visible>System.AddonIsEnabled(plugin.video.amazon-test)</visible>
-					</item>
-					<item>
-						<label>$INFO[System.AddonTitle(plugin.video.hulu)]</label>
-						<onclick>ActivateWindow(videos,plugin://plugin.video.hulu/,return)</onclick>
-						<icon>$INFO[System.AddonIcon(plugin.video.hulu)]</icon>
-						<thumb>$INFO[System.AddonIcon(plugin.video.hulu)]</thumb>
-						<visible>System.AddonIsEnabled(plugin.video.hulu)</visible>
-					</item>
-				</content>
+				<content target="videos">plugin://plugin.video.streaminghub.shinn512/?action=services</content>
 			</control>
 		</definition>
 	</include>

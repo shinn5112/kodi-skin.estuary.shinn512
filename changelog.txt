@@ -1,3 +1,8 @@
+[B]1.1.0[/B]
+• Streaming services widget is now configurable via the Streaming Hub add-on
+• Added a Continue watching widget to the Streaming section
+• Requires plugin.video.streaminghub.shinn512
+
 [B]1.0.0[/B]
 • Forked from Estuary 4.0.0 (Omega)
 • Added a Streaming home menu item with a streaming services widget and a video add-ons widget

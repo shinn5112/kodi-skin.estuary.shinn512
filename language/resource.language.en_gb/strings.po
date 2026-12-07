@@ -937,5 +937,11 @@ msgstr ""
 #: /xml/Home.xml
 #. Shown on the Streaming home menu item when no video add-ons are installed
 msgctxt "#31702"
-msgid "You do not have any video add-ons installed yet. Visit our add-on browser to install streaming add-ons such as Crunchyroll or HIDIVE."
+msgid "You do not have any video add-ons installed yet. Install streaming add-ons, then choose them in the Streaming services list."
+msgstr ""
+
+#: /xml/Home.xml
+#. Header of the widget with items the user has started watching
+msgctxt "#31703"
+msgid "Continue watching"
 msgstr ""
